@@ -1,0 +1,153 @@
+.contact-section {
+  position:relative;
+  background:#17392c;
+  color:#f4f4e8;
+  padding-block:58px 62px;
+  overflow:hidden
+}
+
+.contact-section:after {
+  content:'';
+  position:absolute;
+  width:570px;
+  height:570px;
+  right:-340px;
+  top:-150px;
+  border:1px solid #cfe58f23;
+  border-radius:50%;
+  box-shadow:0 0 0 80px #cfe58f07,0 0 0 160px #cfe58f05;
+  pointer-events:none
+}
+
+.contact-top {
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  align-items:center;
+  font:10px var(--mono);
+  color:#b4c5b3
+}
+
+.contact-top .eyebrow {
+  color:#cfe58f
+}
+
+.contact-section h2 {
+  font-size:clamp(65px,8vw,105px);
+  margin-top:37px;
+  line-height:.97;
+  letter-spacing:-.065em;
+  font-weight:550
+}
+
+.contact-section h2 em {
+  color:#d8ef93
+}
+
+.contact-section h2 em span {
+  color:#f6f3e7
+}
+
+.contact-bottom {
+  display:flex;
+  justify-content:space-between;
+  gap:25px;
+  align-items:flex-end;
+  margin-top:35px
+}
+
+.contact-bottom>div>p {
+  font-size:13px;
+  color:#bfceba;
+  line-height:1.8
+}
+
+.contact-email-row {
+  display:flex;
+  gap:20px;
+  align-items:center;
+  margin-top:20px
+}
+
+.contact-email-row>a {
+  font-size:clamp(18px,2.4vw,28px);
+  letter-spacing:-.025em;
+  line-height:1.5;
+  border-bottom:1px solid #cfe58f70;
+  padding-bottom:5px
+}
+
+.contact-email-row>a span {
+  font-size:20px;
+  padding-left:9px;
+  color:#d8ef93
+}
+
+.copy-email {
+  display:grid;
+  place-items:center;
+  background:transparent;
+  border:1px solid #cfe58f55;
+  color:#d8ef93;
+  width:37px;
+  height:37px;
+  border-radius:4px
+}
+
+.copy-email:hover {
+  background:#ffffff0c
+}
+
+.copy-email svg {
+  width:17px;
+  height:17px
+}
+
+.copy-status {
+  display:block;
+  min-height:19px;
+  font:10px/1.8 var(--mono);
+  color:#d8ef93;
+  margin-top:8px
+}
+
+.social-links {
+  display:flex;
+  gap:25px;
+  position:relative;
+  z-index:1;
+  margin-bottom:29px;
+  font-size:12px
+}
+
+.social-links a span {
+  color:#d8ef93;
+  margin-left:12px
+}
+
+.social-links a:hover {
+  color:#d8ef93
+}
+
+.footer {
+  display:flex;
+  gap:24px;
+  align-items:center;
+  justify-content:space-between;
+  min-height:100px
+}
+
+.footer .logo {
+  font-size:30px
+}
+
+.footer p,.back-top {
+  font-size:11px;
+  color:var(--muted)
+}
+
+.back-top span {
+  color:var(--accent);
+  padding-left:12px
+}
+

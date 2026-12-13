@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f0">
+  <meta name="description" content="Gabriel Delysse, étudiant en BTS SIO SLAM à Plaisir. Développement Java, web et Node.js : découvrez mon projet Aurora et mon parcours.">
+  <meta property="og:title" content="Gabriel Delysse — Portfolio">
+  <meta property="og:description" content="Développement logiciel & web. Un parcours en construction, des projets concrets.">
+  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="light dark">
+  <title>Gabriel Delysse — Développement logiciel & web</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navigation.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/projects.css">
+  <link rel="stylesheet" href="css/parcours.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/print.css">
+  <script defer src="config.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="header">
+    <div class="header-inner container">
+      <a class="logo" href="#accueil" aria-label="Gabriel Delysse, accueil">gd<span>.</span></a>
+      <nav class="navigation" id="navigation" aria-label="Navigation principale">
+        <a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#profil">À propos</a><a href="#veille">Veille</a><a href="#documents">E5</a><a class="mobile-contact" href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-button" type="button" aria-label="Activer le thème sombre" title="Changer de thème"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 13a8.8 8.8 0 0 1-9.7-9.7A9 9 0 1 0 20.7 13Z"/></svg></button>
+        <a class="header-contact" href="#contact">Parlons ensemble <span aria-hidden="true">↗</span></a>
+        <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="reading-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero container" id="accueil" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Développement logiciel & web</p>
+        <h1 id="hero-title">Gabriel<br> Delysse<span class="accent">.</span></h1>
+        <p class="hero-tagline">De la curiosité au code.<br> <em>Un projet après l’autre.</em></p>
+        <p class="hero-description">Étudiant en BTS SIO SLAM, je développe mes compétences entre projets personnels, backend Java et expériences en entreprise.</p>
+        <div class="button-row"><a class="button primary" href="#projets">Découvrir mes projets <span aria-hidden="true">↗</span></a><a class="button secondary" href="assets/cv-gabriel-delysse.pdf" download>Télécharger mon CV <span aria-hidden="true">↓</span></a></div>
+      </div>
+      <div class="identity-card" aria-label="BTS SIO SLAM, deuxième année, Versailles">
+        <div class="identity-top"><span>PROFIL / 001</span><span class="identity-status"><i></i> En apprentissage</span></div>
+        <div class="identity-art" aria-hidden="true">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+          <div class="identity-monogram">g<span>d</span><b>.</b></div>
+          <span class="orbit-label label-java">Java</span><span class="orbit-label label-node">Node.js</span><span class="orbit-label label-web">Web</span>
+          <span class="orbit-point point-a"></span><span class="orbit-point point-b"></span>
+        </div>
+        <div class="identity-bottom"><div><small>ACTUELLEMENT</small><strong>BTS SIO · SLAM</strong><span>2e année — Lycée Jean Vilar</span></div><div class="identity-place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg><span>Versailles<br> France</span></div></div>
+      </div>
+      <div class="hero-footer"><span>Construire · Comprendre · Progresser</span><a href="#projets">Explorer le portfolio <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <section class="section container" id="projets" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">01 — Projets Aurora</p><h2 id="projects-title">Du code qui prend<br> <em>vie.</em></h2></div><p>Un backend et une application de bureau<br> pour relier les services et les joueurs.</p></div>
+      <article class="featured-project">
+        <div class="project-cover"><img src="assets/aurora-cover.svg" alt="Identité visuelle Aurora, aurores vertes sur fond sombre" width="1200" height="720"><span class="cover-label">PROJET PERSONNEL / EN COURS</span><span class="cover-bottom">Backend · Services temps réel</span></div>
+        <div class="project-summary"><div class="project-title"><span class="project-kind">ÉCOSYSTÈME DE JEU</span><h3>Aurora Backend</h3></div><div class="project-intro"><p>Le backend d’un serveur privé Fortnite : des comptes aux profils de jeu, en passant par les sauvegardes et les échanges en temps réel.</p><div class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>XMPP</span><span>Discord</span></div></div></div>
+        <details class="case-study" id="aurora-details"><summary><span>Explorer le projet Aurora</span><span class="details-icon" aria-hidden="true">+</span></summary><div class="case-content">
+          <div class="case-heading"><p class="eyebrow">Le projet en détail</p><h4>Relier les services<br> d’un même univers.</h4><p>Je fais évoluer Aurora autour de plusieurs besoins : conserver les données des joueurs, gérer les sessions et connecter les services du jeu. Ce projet me permet de travailler sur un backend qui doit faire coopérer plusieurs composants.</p></div>
+          <div class="feature-grid"><article><span class="feature-number">01</span><h5>Comptes & sessions</h5><p>Gestion des comptes, création et vérification des sessions, persistance des données utilisateur.</p></article><article><span class="feature-number">02</span><h5>Profils & sauvegardes</h5><p>Évolution des profils de jeu, gestion des objets et sauvegardes, organisation des modifications par compte.</p></article><article><span class="feature-number">03</span><h5>Temps réel & intégrations</h5><p>Connexions XMPP, commandes Discord et échanges avec le launcher pour relier les services.</p></article></div>
+          <div class="architecture"><div class="architecture-title"><span>Architecture simplifiée</span><span>Une lecture du projet</span></div><div class="architecture-flow"><div class="architecture-node"><small>INTERFACE</small><strong>Client / Launcher</strong></div><span class="flow-arrow" aria-hidden="true">→</span><div class="architecture-node main-node"><small>APPLICATION</small><strong>Node.js + Express</strong></div><span class="flow-arrow" aria-hidden="true">→</span><div class="architecture-node"><small>DONNÉES</small><strong>MongoDB / fichiers</strong></div></div><p>Services associés : messagerie XMPP · bot Discord · profils et sauvegardes.</p></div>
+          <div class="case-learning"><span>Ce que ce projet m’apporte</span><p>Une pratique concrète des API, de la gestion des données et de l’authentification, ainsi que l’habitude de documenter et de faire évoluer un projet dans la durée.</p></div>
+        </div></details>
+        <div class="project-gallery"><div class="gallery-heading"><h4>Le projet en images</h4><span>Galerie</span></div><div class="capture-grid"><figure class="capture"><button type="button" class="capture-button" data-capture="assets/captures/backend-01.png" data-caption="Comptes, profils et services" aria-label="Agrandir : Comptes, profils et services"><img src="assets/captures/backend-01.png" alt="Comptes, profils et services — Aurora backend" width="1440" height="900" loading="lazy"><span class="capture-zoom" aria-hidden="true">↗</span></button><figcaption>Comptes, profils et services</figcaption></figure><figure class="capture"><button type="button" class="capture-button" data-capture="assets/captures/backend-02.png" data-caption="Architecture et fonctionnement" aria-label="Agrandir : Architecture et fonctionnement"><img src="assets/captures/backend-02.png" alt="Architecture et fonctionnement — Aurora backend" width="1440" height="900" loading="lazy"><span class="capture-zoom" aria-hidden="true">↗</span></button><figcaption>Architecture et fonctionnement</figcaption></figure></div></div>
+      </article>
+
+      <article class="featured-project launcher-project" id="aurora-launcher">
+        <div class="launcher-banner"><div><span class="project-kind">APPLICATION DE BUREAU / WINDOWS</span><h3>Aurora Launcher</h3><p>L’interface entre le joueur et les services Aurora.</p></div><div class="launcher-emblem" aria-hidden="true"><span>AU</span><small>LAUNCHER</small></div></div>
+        <div class="project-summary"><div class="project-title"><span class="project-kind">INTERFACE & INTÉGRATION NATIVE</span><h3>Du web<br> au bureau.</h3></div><div class="project-intro"><p>Une application Windows pour retrouver ses versions de jeu, lancer une partie et consulter les informations de son compte. Le launcher échange avec le backend Aurora et propose une connexion liée à Discord.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Tauri</span><span>Rust</span><span>Vite</span><span>CSS</span></div></div></div>
+        <details class="case-study"><summary><span>Explorer le launcher Aurora</span><span class="details-icon" aria-hidden="true">+</span></summary><div class="case-content"><div class="case-heading"><p class="eyebrow">Une application connectée</p><h4>Un point d’entrée<br> pour les joueurs.</h4><p>Le travail relie une interface React et TypeScript à des fonctions natives Tauri et Rust. L’objectif est de rassembler la bibliothèque de versions, le lancement du jeu et les données du compte dans une même application.</p></div><div class="feature-grid"><article><span class="feature-number">01</span><h5>Bibliothèque & lancement</h5><p>Gestion des versions installées, sélection du dossier du jeu et lancement depuis l’interface de bureau.</p></article><article><span class="feature-number">02</span><h5>Compte & communauté</h5><p>Connexion Discord, informations du profil et affichage des rôles et de la présence associés au compte.</p></article><article><span class="feature-number">03</span><h5>Données & personnalisation</h5><p>Consultation de la progression, des quêtes et des serveurs disponibles, avec des réglages et des thèmes d’interface.</p></article></div><div class="case-learning"><span>Ce que ce projet m’apporte</span><p>La pratique de TypeScript et React, la communication entre interface et fonctions natives, et la gestion du chargement, des erreurs et de la reconnexion aux services.</p></div></div></details>
+        <div class="project-gallery"><div class="gallery-heading"><h4>Le projet en images</h4><span>Galerie</span></div><div class="capture-grid"><figure class="capture"><button type="button" class="capture-button" data-capture="assets/captures/launcher-01.png" data-caption="Accueil et bibliothèque de versions" aria-label="Agrandir : Accueil et bibliothèque de versions"><img src="assets/captures/launcher-01.png" alt="Accueil et bibliothèque de versions — Aurora launcher" width="1440" height="900" loading="lazy"><span class="capture-zoom" aria-hidden="true">↗</span></button><figcaption>Accueil et bibliothèque de versions</figcaption></figure><figure class="capture"><button type="button" class="capture-button" data-capture="assets/captures/launcher-02.png" data-caption="Compte et progression" aria-label="Agrandir : Compte et progression"><img src="assets/captures/launcher-02.png" alt="Compte et progression — Aurora launcher" width="1440" height="900" loading="lazy"><span class="capture-zoom" aria-hidden="true">↗</span></button><figcaption>Compte et progression</figcaption></figure></div></div>
+      </article>
+      <div class="project-footer"><p>Retrouve aussi mon profil et mes dépôts publics.</p><a class="text-link" href="https://github.com/DrakiJS" target="_blank" rel="noopener noreferrer">Explorer mon GitHub <span aria-hidden="true">↗</span></a></div>
+    </section>
+
+    <section class="section experience-section" id="parcours" aria-labelledby="experience-title"><div class="container">
+      <div class="section-heading"><div><p class="eyebrow">02 — Expériences</p><h2 id="experience-title">Apprendre avec<br> <em>les autres.</em></h2></div><p>Des stages en développement et en données,<br> puis l’expérience du travail au quotidien.</p></div>
+      <div class="experience-list">
+        <article class="experience-item"><div class="experience-date">2025 & 2026<span>Deux stages</span></div><div class="experience-body"><div class="experience-title"><h3>HN Services</h3><span>Charenton-le-Pont</span></div><h4>Développement backend Java</h4><p>Participation au développement backend et réalisation de tests unitaires avec l’équipe. Découverte d’Angular et utilisation de GitLab et GitHub dans un contexte professionnel.</p><div class="tags"><span>Java</span><span>Tests unitaires</span><span>Angular</span><span>Git</span></div></div><span class="experience-type">Développement</span></article>
+        <article class="experience-item"><div class="experience-date">2024<span>Stage · 6 semaines</span></div><div class="experience-body"><div class="experience-title"><h3>Insee</h3></div><h4>Premiers pas dans les données</h4><p>Participation à la collecte et à l’organisation de données statistiques en équipe. Initiation à l’analyse et au traitement de données avec R.</p><div class="tags"><span>R</span><span>Données statistiques</span><span>Travail en équipe</span></div></div><span class="experience-type">Données</span></article>
+        <article class="experience-item"><div class="experience-date">Depuis sept. 2026<span>Emploi étudiant</span></div><div class="experience-body"><div class="experience-title"><h3>Advanced Retail</h3><span>Paris</span></div><h4>Manutention le week-end</h4><p>Manutention et organisation de marchandises dans des grands magasins parisiens, notamment aux Galeries Lafayette et au Bon Marché.</p></div><span class="experience-type">Organisation</span></article>
+      </div>
+      <details class="earlier-experiences"><summary>Les premières découvertes du monde professionnel <span class="details-icon" aria-hidden="true">+</span></summary><div class="earlier-grid"><article><span>2023–2024 · 5 semaines</span><h3>K-ciopé</h3><p>Découverte du développement et de bibliothèques sur différents projets avec Visual Studio et Visual Studio Code.</p></article><article><span>2022–2023 · 3 semaines</span><h3>Digit Access</h3><p>Découverte du fonctionnement d’une entreprise spécialisée dans la distribution de matériel photo.</p></article></div></details>
+    </div></section>
+
+    <section class="section container" id="competences" aria-labelledby="skills-title"><div class="section-heading"><div><p class="eyebrow">03 — Compétences</p><h2 id="skills-title">Une boîte à outils<br> <em>qui s’enrichit.</em></h2></div><p>Des technologies mises en pratique,<br> et d’autres que je continue à découvrir.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-top"><span class="skill-symbol" aria-hidden="true">{ }</span><span>01</span></div><h3>Développement backend</h3><p>Java en stage chez HN Services. Node.js, Express et MongoDB sur Aurora.</p><div class="tags"><span>Java</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>PHP</span></div></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-symbol" aria-hidden="true">&lt;/&gt;</span><span>02</span></div><h3>Web & interfaces</h3><p>Les bases du web pour construire des interfaces, avec une découverte d’Angular en stage.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Angular</span></div></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-symbol" aria-hidden="true">↗</span><span>03</span></div><h3>Outils & pratique</h3><p>Versionner le code, collaborer et écrire des tests unitaires pour accompagner le développement.</p><div class="tags"><span>Git</span><span>GitHub</span><span>GitLab</span><span>Tests unitaires</span><span>VS Code</span><span>Visual Studio</span></div></article>
+      </div><div class="skills-note"><span>J’explore aussi</span><p>R pour l’analyse de données · C# : notions</p></div>
+    </section>
+
+    <section class="section profile-section" id="profil" aria-labelledby="profile-title"><div class="container profile-grid">
+      <div class="profile-heading"><p class="eyebrow">04 — À propos</p><h2 id="profile-title">Curieux de nature.<br> <em>Développeur<br> en devenir.</em></h2><p>Basé à Versailles, je suis en deuxième année de BTS SIO, option SLAM, au lycée Jean Vilar à Plaisir.</p><p>Ce qui m’intéresse : comprendre comment fonctionne une application, relier ses différentes parties et progresser en construisant des projets. Mes stages et Aurora me permettent de passer de la théorie à la pratique.</p><a class="text-link" href="assets/cv-gabriel-delysse.pdf" download>Mon parcours en PDF <span aria-hidden="true">↓</span></a></div>
+      <div class="education"><span class="education-label">MON PARCOURS DE FORMATION</span><article class="education-item"><span class="education-dot"></span><time>2024 — 2026</time><h3>BTS SIO · Option SLAM</h3><p>2e année · Lycée Jean Vilar, Plaisir</p><span class="education-tag">Solutions logicielles et applications métiers</span></article><article class="education-item"><span class="education-dot"></span><time>2025</time><h3>Bac professionnel SN</h3><p>Lycée Jean Moulin, Le Chesnay-Rocquencourt</p><span class="education-tag">Mention Assez Bien</span></article><article class="education-item"><span class="education-dot"></span><time>Juillet 2024</time><h3>Service National Universel</h3></article><div class="profile-values"><span>Curiosité</span><span>Autonomie</span><span>Esprit d’équipe</span></div></div>
+    </div></section>
+
+
+    <section class="section watch-section" id="veille" aria-labelledby="watch-title"><div class="container"><div class="section-heading"><div><p class="eyebrow">05 — Veille technologique</p><h2 id="watch-title">Continuer à apprendre.<br> <em>Rester curieux.</em></h2></div><p>Un espace pour rassembler les ressources<br> qui accompagnent mon apprentissage.</p></div><div class="watch-card"><div><span class="watch-label">MA COLLECTION DE RESSOURCES</span><h3>Ma veille sur Pearltrees</h3><p>Retrouve ma collection Pearltrees et les ressources que je rassemble au fil de mes recherches.</p><a id="pearltrees-link" class="button primary" target="_blank" rel="noopener noreferrer" hidden>Ouvrir dans Pearltrees <span aria-hidden="true">↗</span></a><p class="watch-pending" id="pearltrees-pending">Collection Pearltrees à venir.</p><noscript><p><a href="https://www.pearltrees.com/gabriel7800006" target="_blank" rel="noopener noreferrer">Ouvrir ma collection Pearltrees</a></p></noscript></div><div class="watch-graphic" aria-hidden="true"><span>Lire</span><i></i><span>Relier</span><i></i><span>Retenir</span></div></div>
+      <div class="watch-embed" id="pearltrees-embed" hidden>
+        <div class="watch-embed-view"><iframe id="pearltrees-frame" title="Veille technologique de Gabriel Delysse sur Pearltrees" width="853" height="604" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="watch-embed-footer"><span>Gabriel7800006 · Pearltrees</span><a href="https://www.pearltrees.com/gabriel7800006" target="_blank" rel="noopener noreferrer">Ouvrir la collection dans un nouvel onglet ↗</a></div>
+      </div>
+    </div></section>
+    <section class="section container documents-section" id="documents" aria-labelledby="documents-title"><div class="section-heading"><div><p class="eyebrow">06 — Dossier E5</p><h2 id="documents-title">Les réalisations,<br> <em>en synthèse.</em></h2></div><p>BTS SIO · Option SLAM<br> Session 2026</p></div><div class="document-card"><div class="document-symbol" aria-hidden="true">E5<span>PDF</span></div><div class="document-description"><h3>Tableau de synthèse des réalisations professionnelles</h3><p>Retrouve les réalisations présentées dans le portfolio et les compétences mobilisées dans le cadre du BTS SIO.</p><p class="document-note">Numéro de candidat et dates précises à compléter.</p></div><div class="document-actions"><a class="button primary" href="assets/documents/tableau-synthese-e5-gabriel-delysse.pdf" target="_blank" rel="noopener noreferrer">Consulter le PDF <span aria-hidden="true">↗</span></a><a class="text-link" href="assets/documents/tableau-synthese-e5-gabriel-delysse.xlsx" download>Version Excel modifiable <span aria-hidden="true">↓</span></a></div></div></section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container">
+      <div class="contact-top"><p class="eyebrow">07 — Contact</p><span>Versailles, France</span></div><h2 id="contact-title">Et si on en<br> <em>parlait<span>?</span></em></h2><div class="contact-bottom"><div><p>Une opportunité, un projet ou simplement<br> l’envie d’échanger sur le développement ?</p><div class="contact-email-row"><a href="mailto:gdelysse@gmail.com">gdelysse@gmail.com <span aria-hidden="true">↗</span></a><button type="button" class="copy-email" aria-label="Copier l’adresse e-mail" title="Copier l’adresse e-mail"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M15 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h3"/></svg></button></div><span class="copy-status" role="status" aria-live="polite"></span></div><div class="social-links"><a href="https://github.com/DrakiJS" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/gabriel-delysse-b532323b7/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="assets/cv-gabriel-delysse.pdf" download>Mon CV <span aria-hidden="true">↓</span></a></div></div>
+    </div></section>
+  </main>
+  <footer class="footer container"><a class="logo" href="#accueil" aria-label="Retour à l’accueil">gd<span>.</span></a><p>© <span id="year">2026</span> Gabriel Delysse</p><a class="back-top" href="#accueil">Retour en haut <span aria-hidden="true">↑</span></a></footer>
+
+  <dialog class="capture-dialog" id="capture-dialog" aria-labelledby="capture-caption"><button type="button" class="capture-close" aria-label="Fermer la capture">×</button><img id="capture-full" alt=""><p id="capture-caption"></p></dialog>
+</body>
+</html>

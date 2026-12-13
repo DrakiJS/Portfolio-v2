@@ -1,0 +1,87 @@
+/* Projets complémentaires, captures, veille et dossier E5. */
+[hidden] { display: none !important; }
+.launcher-project { margin-top: 40px; }
+.launcher-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 48px 36px;
+  background: #192f3a;
+  color: #eef5eb;
+}
+.launcher-banner .project-kind { color: #aac6cc; }
+.launcher-banner h3 { font-size: clamp(32px, 4vw, 52px); line-height: 1.15; letter-spacing: -.05em; margin: 15px 0; font-weight: 550; }
+.launcher-banner p { color: #c1d0d1; font-size: 14px; }
+.launcher-emblem { width: 130px; height: 130px; flex: none; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid #a7d8d044; border-radius: 22px; background: #aacbbb0a; }
+.launcher-emblem span { font-size: 44px; letter-spacing: -.07em; color: #d8ef93; }
+.launcher-emblem small { font: 9px var(--mono); letter-spacing: .12em; color: #b7d0cf; }
+.project-gallery { border-top: 1px solid var(--line); padding: 28px 36px 32px; }
+.gallery-heading { display: flex; justify-content: space-between; gap: 20px; align-items: center; margin-bottom: 19px; }
+.gallery-heading h4 { font-size: 16px; font-weight: 600; }
+.gallery-heading > span { font: 10px var(--mono); color: var(--muted); }
+.capture-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.capture { margin: 0; min-width: 0; }
+.capture-button { display: block; position: relative; width: 100%; padding: 0; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: var(--soft); }
+.capture-button img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: contain; transition: transform .25s; }
+.capture-button:hover img { transform: scale(1.02); }
+.capture-zoom { position: absolute; right: 12px; bottom: 12px; display: grid; place-items: center; width: 31px; height: 31px; background: #172d22; color: #d8ef93; border-radius: 50%; }
+.capture figcaption { font-size: 12px; color: var(--muted); margin-top: 10px; }
+.capture-dialog { max-width: min(1200px, 94vw); max-height: 94vh; padding: 48px 20px 20px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); color: var(--ink); }
+.capture-dialog::backdrop { background: #04150dcb; backdrop-filter: blur(4px); }
+.capture-dialog img { max-width: 100%; max-height: 75vh; width: auto; height: auto; margin: auto; object-fit: contain; }
+.capture-dialog p { margin-top: 15px; font-size: 13px; }
+.capture-close { position: absolute; top: 8px; right: 10px; width: 34px; height: 34px; border: 0; background: none; color: var(--ink); font-size: 27px; }
+.watch-section { background: var(--soft); border-block: 1px solid var(--line); }
+.watch-card { display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: center; padding: 38px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.watch-label { color: var(--accent); font: 10px var(--mono); letter-spacing: .06em; }
+.watch-card h3 { font-size: 28px; font-weight: 550; letter-spacing: -.04em; margin-top: 13px; }
+.watch-card p { color: var(--muted); font-size: 14px; margin-top: 14px; max-width: 590px; }
+.watch-card .button { margin-top: 23px; }
+.watch-card .watch-pending { font-size: 12px; border-left: 2px solid var(--accent); padding-left: 12px; margin-top: 24px; }
+.watch-graphic { display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--forest); }
+.watch-graphic span { width: 76px; height: 76px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; font-size: 13px; background: var(--soft); }
+.watch-graphic i { height: 1px; width: 18px; background: var(--line); }
+:root[data-theme=dark] .watch-graphic { color: var(--lime); }
+.watch-embed { margin-top: 24px; min-width: 0; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--surface); }
+.watch-embed-view { height: 604px; overflow: hidden; }
+.watch-embed iframe { display: block; width: 100%; height: 604px; max-width: none; border: 0; transform-origin: top left; background: #fff; color-scheme: light; }
+.watch-embed-footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 17px 22px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+.watch-embed-footer a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.document-card { display: grid; grid-template-columns: 78px 1fr auto; gap: 30px; align-items: center; border: 1px solid var(--line); border-radius: 9px; padding: 30px; background: var(--surface); }
+.document-symbol { width: 72px; height: 90px; border: 1px solid var(--line); border-radius: 4px; background: var(--soft); display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 27px; font-weight: 600; }
+.document-symbol span { font: 9px var(--mono); margin-top: 5px; color: var(--muted); }
+.document-description h3 { font-size: 20px; line-height: 1.4; letter-spacing: -.025em; font-weight: 600; }
+.document-description p { color: var(--muted); font-size: 13px; margin-top: 10px; }
+.document-description .document-note { font-size: 11px; }
+.document-actions { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+.document-actions .text-link { font-size: 11px; gap: 8px; }
+@media (max-width: 1120px) {
+  .header-contact { display: none; }
+  .navigation { gap: 22px; }
+  .watch-card { gap: 25px; padding: 28px; }
+  .watch-graphic span { width: 64px; height: 64px; }
+  .watch-graphic i { width: 8px; }
+  .document-card { grid-template-columns: 65px 1fr; gap: 25px; }
+  .document-actions { grid-column: 2; }
+}
+@media (max-width: 780px) {
+  .launcher-banner { padding: 29px 24px; gap: 20px; }
+  .launcher-emblem { display: none; }
+  .launcher-banner p { font-size: 12px; }
+  .project-gallery { padding: 24px; }
+  .capture-grid { grid-template-columns: 1fr; gap: 23px; }
+  .watch-card { grid-template-columns: 1fr; padding: 24px; gap: 30px; }
+  .watch-card h3 { font-size: 25px; }
+  .watch-card p { font-size: 13px; }
+  .watch-graphic { justify-content: flex-start; }
+  .document-card { grid-template-columns: 1fr; padding: 24px; gap: 20px; }
+  .document-actions { grid-column: auto; }
+  .document-description h3 { font-size: 19px; }
+  .capture-dialog { padding-inline: 10px; max-width: 96vw; }
+}
+@media print {
+  .capture-dialog, .capture-zoom, .watch-graphic, .watch-embed, .document-actions { display: none; }
+  .capture-grid { grid-template-columns: 1fr 1fr; }
+  .launcher-banner { background: white; color: black; }
+}

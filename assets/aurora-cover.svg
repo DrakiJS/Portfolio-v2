@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" fill="none">
+<defs><linearGradient id="bg" x1="110" y1="70" x2="1080" y2="720" gradientUnits="userSpaceOnUse"><stop stop-color="#10261f"/><stop offset="1" stop-color="#08251f"/></linearGradient><linearGradient id="light" x1="50" y1="720" x2="1120" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#acda76" stop-opacity="0"/><stop offset=".4" stop-color="#b5e283" stop-opacity=".12"/><stop offset=".65" stop-color="#d6ef9c" stop-opacity=".64"/><stop offset="1" stop-color="#8bcfaf" stop-opacity="0"/></linearGradient><linearGradient id="edge" x1="100" y1="700" x2="1180" y2="100" gradientUnits="userSpaceOnUse"><stop stop-color="#daefab" stop-opacity="0"/><stop offset=".5" stop-color="#d1ec9a" stop-opacity=".5"/><stop offset="1" stop-color="#a9e3cb" stop-opacity="0"/></linearGradient><pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" stroke="#cce5bd" stroke-opacity=".045"/></pattern></defs>
+<path fill="url(#bg)" d="M0 0h1200v720H0z"/><path fill="url(#grid)" d="M0 0h1200v720H0z"/>
+<path d="M-100 800C120 110 390 800 630 350S1030-100 1320-70V700H-100Z" fill="url(#light)"/><path d="M-120 750C160 160 380 730 640 330S1030-70 1320-90" stroke="url(#edge)" stroke-width="2"/>
+<path d="M-130 760C200 250 420 710 730 260S1110-60 1330-50V750Z" fill="url(#light)" opacity=".55"/><path d="M-130 760C200 250 420 710 730 260S1110-60 1330-50" stroke="url(#edge)" stroke-width="1" opacity=".8"/>
+<circle cx="600" cy="365" r="218" stroke="#d7e9be" stroke-opacity=".1"/><circle cx="600" cy="365" r="250" stroke="#d7e9be" stroke-opacity=".055" stroke-dasharray="3 9"/>
+<path d="m577 200 23-45 24 45m-35-15h22" stroke="#d8ef93" stroke-width="3" stroke-linecap="square"/>
+<text x="600" y="385" text-anchor="middle" fill="#f3f5e8" font-family="Segoe UI,Arial,sans-serif" font-size="116" font-weight="300" letter-spacing="18">AURORA</text>
+<text x="600" y="430" text-anchor="middle" fill="#d6e5c4" font-family="Consolas,monospace" font-size="12" letter-spacing="5">ACCOUNTS / PROFILES / REALTIME</text>
+<g fill="#d8ef93"><circle cx="190" cy="190" r="2"/><circle cx="1080" cy="490" r="2"/><circle cx="960" cy="160" r="1.5"/><circle cx="350" cy="540" r="1.5"/></g>
+<g stroke="#cfe58f" stroke-opacity=".35"><path d="M80 320v20m-10-10h20M1100 280v20m-10-10h20"/></g>
+</svg>

@@ -1,0 +1,53 @@
+@media print {
+  .header,.identity-card,.hero-footer,.button-row,.copy-email,.social-links,.back-top,.reading-progress {
+    display:none
+  }
+  body {
+    background:white;
+    color:black
+  }
+  .container {
+    width:100%
+  }
+  .section,.hero {
+    padding-block:25px
+  }
+  .hero {
+    display:block
+  }
+  .hero h1 {
+    font-size:52px
+  }
+  .section-heading h2,h2 {
+    font-size:30px
+  }
+  .project-cover {
+    max-height:180px
+  }
+  .contact-section {
+    background:white;
+    color:black
+  }
+  .contact-section h2 {
+    font-size:38px
+  }
+  .contact-section .eyebrow,.contact-bottom>div>p,.contact-top {
+    color:black
+  }
+  .contact-section:after {
+    display:none
+  }
+  .case-study:not([open]) .case-content {
+    display:block
+  }
+  .tags>span {
+    border-color:#ccc
+  }
+  .experience-item,.skill-card {
+    break-inside:avoid
+  }
+  .footer {
+    min-height:60px
+  }
+}
+
