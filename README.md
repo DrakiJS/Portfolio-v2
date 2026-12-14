@@ -51,8 +51,8 @@ Dans `config.js`, `pearltreesUrl` contient l’adresse publique et `pearltreesEm
 
 ## Tableau E5
 
-Les versions PDF et Excel modifiable sont dans `assets/documents/` et accessibles depuis la rubrique E5. Session : 2026 ; option : SLAM ; première année : 2024–2025 ; seconde année : 2025–2026.
+Les versions PDF et Excel modifiable sont dans `assets/documents/` et accessibles depuis la rubrique E5. Session : 2027 ; option : SLAM ; première année : 2025–2026 ; seconde année en cours : 2026–2027. Un seul stage a été effectué chez HN Services, en première année. Aucun stage de deuxième année n’a encore été effectué.
 
 Les croix correspondent aux compétences documentées par les réalisations. Une case vide signifie « non retenue ou à justifier ». Le tableau conserve l’état établi lors de sa préparation : captures et contenu de veille à justifier. L’intégration du lien Pearltrees seule ne modifie pas les croix. La seconde page du PDF explique les choix de remplissage.
 
-À compléter : numéro de candidat, URL publique du portfolio, dates exactes et répartition des missions entre les stages HN Services. Le CV regroupe leurs missions ; les croix des stages restent donc à renseigner après confirmation. Toute correction dans Excel doit aussi être reportée dans le PDF.
+À compléter : numéro de candidat, dates exactes et justificatifs détaillés du stage HN Services. Les croix du stage restent à renseigner après validation des compétences. URL du portfolio : https://drakijs.github.io/Portfolio-v2/. Toute correction dans Excel doit aussi être reportée dans le PDF.
